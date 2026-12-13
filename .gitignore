@@ -1,0 +1,26 @@
+# --- 大型数据与模型权重 (千万不要传，GitHub单文件限100M) ---
+*.nc
+*.npz
+*.csv
+*.pth
+datas_cygnss/
+results/
+logs/
+preprocess/
+
+# --- Python 编译缓存 ---
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# --- 虚拟环境 ---
+venv/
+env/
+.conda/
+
+# --- 系统与编辑器隐藏文件 ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
