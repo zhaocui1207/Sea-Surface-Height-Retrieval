@@ -6,7 +6,9 @@
 datas_cygnss/
 results/
 logs/
-preprocess/
+preprocess/DTU18
+preprocess/DTU23
+preprocess/images
 
 # --- Python 编译缓存 ---
 __pycache__/
