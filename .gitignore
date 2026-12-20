@@ -8,7 +8,6 @@ results/
 logs/
 preprocess/DTU18
 preprocess/DTU23
-preprocess/images
 
 # --- Python 编译缓存 ---
 __pycache__/
