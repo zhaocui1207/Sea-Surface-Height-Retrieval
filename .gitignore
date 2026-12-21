@@ -3,6 +3,7 @@
 *.npz
 *.csv
 *.pth
+bak/
 datas_cygnss/
 results/
 logs/
